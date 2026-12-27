@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+  <defs>
+    <radialGradient id="eglow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0E1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bag" x1="160" y1="88" x2="160" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262F40"/>
+      <stop offset="100%" stop-color="#141923"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="196" y1="54" x2="232" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="20" fill="#0E1117"/>
+  <ellipse cx="160" cy="128" rx="124" ry="86" fill="url(#eglow)"/>
+  <!-- confetti sparks -->
+  <circle cx="80" cy="82" r="3" fill="#FBBF24" opacity="0.85"/>
+  <circle cx="106" cy="54" r="2.2" fill="#34D399" opacity="0.85"/>
+  <circle cx="246" cy="124" r="2.8" fill="#FBBF24" opacity="0.75"/>
+  <circle cx="236" cy="164" r="2" fill="#34D399" opacity="0.65"/>
+  <path d="M84 140l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6z" fill="#34D399" opacity="0.7"/>
+  <path d="M248 70l2.5 5 5 2.5-5 2.5-2.5 5-2.5-5-5-2.5 5-2.5 2.5-5z" fill="#FBBF24" opacity="0.85"/>
+  <!-- bag handle -->
+  <path d="M132 92V76C132 61.6 144.5 50 160 50C175.5 50 188 61.6 188 76V92" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  <!-- gourmet bag body -->
+  <path d="M108 92H212L222 190C222.6 194.6 219 198 214.4 198H105.6C101 198 97.4 194.6 98 190L108 92Z" fill="url(#bag)" stroke="#374151" stroke-width="1.5"/>
+  <path d="M104 128H216" stroke="#F59E0B" stroke-width="3" stroke-opacity="0.75"/>
+  <circle cx="160" cy="156" r="14" fill="#1F2937" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <path d="M154 156h12M160 150v12" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+  <!-- emerald check emblem -->
+  <circle cx="212" cy="84" r="24" fill="url(#badge)" stroke="#0E1117" stroke-width="4"/>
+  <path d="M201 84.5L208.5 92L223 76" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

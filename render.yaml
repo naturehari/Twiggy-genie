@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: twiggy-genie-api
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: TWIGGY_DB_PATH
+        value: /tmp/twiggy.db
+      - key: CONFIRMATION_TTL_MINUTES
+        value: "5"
+      - key: HIGH_VALUE_THRESHOLD
+        value: "2000"
+      - key: LLM_PROVIDER
+        value: auto
+      - key: CORS_ORIGINS
+        value: "*"
+      # Set OPENAI_API_KEY or GEMINI_API_KEY securely in Render Dashboard (optional)
