@@ -199,7 +199,9 @@ Full report saved to [`evaluation/report.md`](evaluation/report.md) and [`evalua
   - Health check: `/health`
   - Optional env vars: `OPENAI_API_KEY` or `GEMINI_API_KEY`, `CORS_ORIGINS`, `TWIGGY_DB_PATH` (mount a persistent disk in production so SQLite survives redeploys).
 - **Frontend (Vercel):** Configured via [`vercel.json`](vercel.json) serving `frontend/`. Update `window.TWIGGY_CONFIG.API_BASE_URL` in `frontend/config.js` to your deployed backend URL for split deployments.
-- **Deployment Status:** Local configs verified; live public URL requires connecting your Render/Vercel and GitHub accounts.
+- **Deployment Status:** Live Application: https://twiggy-genie-api-89f7.onrender.com
+
+Health Check: https://twiggy-genie-api-89f7.onrender.com/health
 
 ---
 
